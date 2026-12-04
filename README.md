@@ -2,6 +2,10 @@
 
 On-device Android app protector for converting Dalvik methods into native libraries directly on your phone.
 
+## Preview
+
+![Dex2C Studio Preview](preview.jpg)
+
 ## Features
 
 - **Package Support**: Works with `.apk`, `.xapk`, `.apks`, and `.aab` files.
