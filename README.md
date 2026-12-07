@@ -13,6 +13,9 @@ On-device Android app protector for converting Dalvik methods into native librar
 - **Multi-ABI & Optimization**: Target `arm64-v8a`, `armeabi-v7a`, `x86_64`, or `x86` with `-O0`, `-O1`, or `-O2`.
 - **Automatic Repackaging & Signing**: Outputs install-ready signed packages (APK v1/v2/v3 and AAB JAR signing), preserving existing `Application` classes and `AppComponentFactory` components.
 - **Load-Time Dynamic Protections**:
+
+  - **Dynamic Signature Verification**
+  
   - **Encrypt Strings & Loader**: Encrypts the native string pool and JNI loader strings, decrypting them at library load time.
   - **Encrypt VM Bytecode**: Encrypts per-method VM instructions and try-catch tables on load.
   - **Encrypt Resolver Tables**: Encrypts method, field, type, and native register tables on load.
@@ -27,3 +30,7 @@ On-device Android app protector for converting Dalvik methods into native librar
 ## Community & Updates
 
 - Telegram: https://t.me/AndroidReverseTool
+
+## Disclaimer
+
+Dex2C Studio is intended for legitimate use only — protecting apps you own or are authorized to modify, against reverse engineering, tampering, and piracy. It must not be used to obfuscate, protect, or distribute malware or any other unlawful software. Users are solely responsible for how they use this tool; the developer(s) accept no liability for misuse.
